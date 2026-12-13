@@ -8,8 +8,6 @@ O meni
 
 💻 Trenutno se učim: [vstavi npr. javo, spletno programiranje, baze podatkov...]
 
-⚡ Zanimanja: [vstavi 2–3 stvari, npr. strojna oprema, razvoj iger, omrežja, šport...]
-
 Kaj najdeš tukaj?
 
 Repozitorije z vajami in projekti iz šole
