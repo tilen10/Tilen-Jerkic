@@ -4,7 +4,7 @@ Dijak 3. letnika programa Tehnik računalništva. Na tem profilu objavljam šols
 
 ## 👨‍💻 O meni
 - 🎓 **Izobraževanje:** 3. letnik, Tehnik računalništva
-- 💻 **Trenutno se učim:** [vstavi npr. Javo, spletno programiranje, baze podatkov...]
+- 💻 **Trenutno se učim:** Javo, Html in CSS
 
 ## 📂 Kaj najdeš tukaj?
 - 📚 Repozitorije z vajami in projekti iz šole
